@@ -1,17 +1,20 @@
-# obsidian-rag
+# obsidian-rag-mcp
+
+MCP server for local Obsidian RAG — hybrid search + rerank so agents can retrieve your notes with less token use and better relevance.
 
 Local RAG pipeline for an Obsidian vault: ingest markdown, FAISS vector index, hybrid (BM25 + vector) search, cross-encoder rerank, and MCP tools for Cursor.
 
 ## Requirements
 
-- Python 3.11+ (project uses `.venv` on D: drive)
+- Python 3.11+ (project uses `.venv`)
 - [Ollama](https://ollama.com/) with `bge-m3:567m` for embeddings
 - NVIDIA GPU optional (rerank uses PyTorch; CPU fallback possible)
 
 ## Setup
 
 ```powershell
-cd D:\CODE\obsidian-rag
+git clone https://github.com/ru9208/obsidian-rag-mcp.git
+cd obsidian-rag-mcp
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 copy .env.example .env
