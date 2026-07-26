@@ -1,0 +1,21 @@
+# Install (inside project .venv on D: drive):
+#   .venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# Step 4: FAISS vector store
+faiss-cpu
+
+# Step 5: hybrid BM25
+rank-bm25
+
+# Step 5b: rerank (pin 2.5.1; 2.13 breaks c10.dll on this Windows build)
+# GPU wheel (GTX 1060): install manually if pip download fails:
+#   curl -L -C - -o .downloads/torch-2.5.1+cu121-cp311-cp311-win_amd64.whl https://mirrors.aliyun.com/pytorch-wheels/cu121/torch-2.5.1%%2Bcu121-cp311-cp311-win_amd64.whl
+#   .venv\Scripts\python.exe -m pip install .downloads/torch-2.5.1+cu121-cp311-cp311-win_amd64.whl
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+sentence-transformers
+
+# Step 6: MCP server (Cursor)
+mcp
+
+# Future (not implemented yet):

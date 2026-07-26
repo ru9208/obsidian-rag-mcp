@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "obsidian-rag": {
+      "command": "D:\\CODE\\obsidian-rag\\.venv\\Scripts\\python.exe",
+      "args": ["D:\\CODE\\obsidian-rag\\mcp\\server.py"],
+      "env": {}
+    }
+  }
+}

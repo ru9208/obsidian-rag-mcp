@@ -1,0 +1,20 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.downloads/
+*.log
+
+# Local FAISS index (rebuild via ingest/build_index.py)
+data/vectorstore/*
+!data/vectorstore/.gitkeep
+
+# Rerank model weights (download to models/bge-reranker-base)
+models/
+
+# IDE
+.idea/
+.vscode/
+*.swp
